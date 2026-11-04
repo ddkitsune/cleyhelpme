@@ -5,6 +5,8 @@ from app.core.database import engine, Base
 from app.models import * # Registrar todos los modelos en SQLAlchemy
 from app.api.v1.router import api_router
 
+import utils.transport
+import utils.session
 # Crear tablas automáticamente al arrancar
 Base.metadata.create_all(bind=engine)
 
